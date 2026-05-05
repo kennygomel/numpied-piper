@@ -1,0 +1,16 @@
+{
+  "name": "numpied-piper",
+  "module": "index.ts",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "test": "bun run index test",
+    "test:sorted": "bun run index test sorted"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
